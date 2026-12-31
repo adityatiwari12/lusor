@@ -1,0 +1,11 @@
+{"measured":false,"command":["phone","--platform","android","-d","<emulator>","tap","337","1844"],"seconds":1.043,"exit":0}
+{"measured":false,"command":["wait-ms","1300"],"seconds":1.312,"exit":0}
+{"measured":false,"command":["phone","--platform","android","-d","<emulator>","screenshot","fixture.png"],"seconds":2.363,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","tap","392","1738"],"seconds":0.625,"exit":0}
+{"measured":true,"command":["wait-ms","2950"],"seconds":2.958,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","tap","543","1653"],"seconds":0.618,"exit":0}
+{"measured":true,"command":["wait-ms","1700"],"seconds":1.714,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","screenshot","reset-picker.png"],"seconds":1.492,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","tap","743","1844"],"seconds":0.657,"exit":0}
+{"measured":true,"command":["wait-ms","6000"],"seconds":6.001,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","screenshot","result.png"],"seconds":2.652,"exit":0}

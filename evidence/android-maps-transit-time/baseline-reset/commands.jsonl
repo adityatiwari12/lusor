@@ -1,0 +1,6 @@
+{"measured":false,"command":["phone","--platform","android","-d","<emulator>","screenshot","fixture.png"],"seconds":3.033,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","tap","392","1738"],"seconds":0.938,"exit":0}
+{"measured":true,"command":["wait-ms","3000"],"seconds":3.004,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","tap","543","1653"],"seconds":0.87,"exit":0}
+{"measured":true,"command":["wait-ms","1750"],"seconds":1.757,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","screenshot","result.png"],"seconds":1.756,"exit":0}

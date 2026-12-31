@@ -1,0 +1,12 @@
+{"measured":false,"command":["adb","-s","<emulator>","shell","am start -W -a android.intent.action.VIEW -d 'https://www.google.com/maps/dir/?api=1&origin=Grand%20Central%20Terminal%2C%20New%20York&destination=JFK%20Terminal%204&travelmode=transit' -p com.google.android.apps.maps"],"seconds":0.568,"exit":0}
+{"measured":false,"command":["wait-ms","5500"],"seconds":5.51,"exit":0}
+{"measured":false,"command":["phone","--platform","android","-d","<emulator>","screenshot","fixture.png"],"seconds":4.089,"exit":0}
+{"measured":false,"command":["phone","--platform","android","-d","<emulator>","screenshot","fixture-check.png"],"seconds":2.959,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","tap","320","1527"],"seconds":0.77,"exit":0}
+{"measured":true,"command":["wait-ms","1300"],"seconds":1.305,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","tap","733","668"],"seconds":1.045,"exit":0}
+{"measured":true,"command":["wait-ms","900"],"seconds":0.913,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","screenshot","last-picker.png"],"seconds":3.238,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","tap","740","1754"],"seconds":0.617,"exit":0}
+{"measured":true,"command":["wait-ms","3500"],"seconds":3.507,"exit":0}
+{"measured":true,"command":["phone","--platform","android","-d","<emulator>","screenshot","result.png"],"seconds":2.102,"exit":0}
